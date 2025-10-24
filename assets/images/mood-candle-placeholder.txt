@@ -1,0 +1,7 @@
+This file is a placeholder for your MOOD candle image.
+
+To replace this placeholder:
+1. Delete this file
+2. Save your candle image as 'mood-candle.jpg' in this same location
+
+Your candle image should show the beautiful M.O.O.D patriotic sunset design with American flag over ocean waves.
